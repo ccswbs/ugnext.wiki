@@ -38,6 +38,7 @@ to follow the steps below.
       <li>ugnext-playwright Azure Pipeline</li>
     </ul>
   </li>
+  <li>Update the table below. Keep in mind that secrets should never have a default value.</li>
 </ul>
 
 <table>
@@ -45,11 +46,13 @@ to follow the steps below.
     <th>Variable</th>
     <th>Purpose</th>
     <th>Required</th>
+    <th>Secret</th>
     <th>Default Value</th>
   </tr>
   <tr>
     <td>DRUPAL_CLIENT_ID</td>
     <td>The Client ID for the Drupal (Content Hub) GraphQL API.</td>
+    <td>Yes</td>
     <td>Yes</td>
     <td></td>
   </tr>
@@ -57,12 +60,14 @@ to follow the steps below.
     <td>DRUPAL_PREVIEW_SECRET</td>
     <td>The secret used by Drupal to enter into Draft mode.</td>
     <td>Only for production builds.</td>
+    <td>Yes</td>
     <td></td>
   </tr>
   <tr>
     <td>DRUPAL_REVALIDATE_SECRET</td>
     <td>The secret used by Drupal to revalidate pages.</td>
     <td>Only for production builds.</td>
+    <td>Yes</td>
     <td></td>
   </tr>
   <tr>
@@ -71,6 +76,7 @@ to follow the steps below.
       The API token for retrieving University of Guelph's custom FontAwesome NPM
       package
     </td>
+    <td>Yes</td>
     <td>Yes</td>
     <td></td>
   </tr>
@@ -81,17 +87,20 @@ to follow the steps below.
       live Content Hub or a multidev
     </td>
     <td>No</td>
+    <td>No</td>
     <td>https://api.liveugconthub.uoguelph.dev</td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_GTM_ID</td>
     <td>The Google Tag Manager ID that will be used in production.</td>
     <td>No</td>
+    <td>No</td>
     <td></td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_GTM_ID_DEV</td>
     <td>The Google Tag Manager ID that will be used in development.</td>
+    <td>No</td>
     <td>No</td>
     <td></td>
   </tr>
@@ -102,11 +111,13 @@ to follow the steps below.
       Hub.
     </td>
     <td>Yes</td>
+    <td>Yes</td>
     <td></td>
   </tr>
   <tr>
     <td>LDAP_BASE_DN</td>
     <td>Used for Profiles.</td>
+    <td>Yes</td>
     <td>Yes</td>
     <td></td>
   </tr>
@@ -114,11 +125,13 @@ to follow the steps below.
     <td>LDAP_BIND_DN</td>
     <td>Used for Profiles.</td>
     <td>Yes</td>
+    <td>Yes</td>
     <td></td>
   </tr>
   <tr>
     <td>LDAP_PASSWORD</td>
     <td>Used for Profiles.</td>
+    <td>Yes</td>
     <td>Yes</td>
     <td></td>
   </tr>
@@ -126,18 +139,21 @@ to follow the steps below.
     <td>LDAP_URL</td>
     <td>Used for Profiles.</td>
     <td>Yes</td>
+    <td>Yes</td>
     <td></td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_UNIWEB_URL</td>
     <td>Used for Profiles.</td>
     <td>Yes</td>
+    <td>No</td>
     <td></td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_UNIWEB_CLIENT_NAME</td>
     <td>Used for Profiles.</td>
     <td>Yes</td>
+    <td>No</td>
     <td></td>
   </tr>
   <tr>
@@ -147,6 +163,7 @@ to follow the steps below.
       data/yaml/home/stories/ for more.
     </td>
     <td>No</td>
+    <td>No</td>
     <td></td>
   </tr>
   <tr>
@@ -155,6 +172,7 @@ to follow the steps below.
       When set to "true", only published data will be retrieve from data
       sources. (ex. only published pages from Drupal, etc.)
     </td>
+    <td>No</td>
     <td>No</td>
     <td>false</td>
   </tr>
