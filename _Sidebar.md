@@ -6,6 +6,6 @@
     </ul>
   </li>
   <li>
-    <a href="https://github.com/ccswbs/ugnext/wiki/Updating-dependancies">Updating Dependencies</a>
+    <a href="https://github.com/ccswbs/ugnext/wiki/Updating-dependencies">Updating Dependencies</a>
   </li>
 </ul>
