@@ -171,7 +171,7 @@ to follow the steps below.
   <tr>
     <td>ALWAYS_SHOW_PUBLISHED_CONTENT</td>
     <td>
-      When set to "true", only published data will be retrieve from data
+      When set to "true", only published data will be retrieved from data
       sources. (ex. only published pages from Drupal, etc.)
     </td>
     <td>No</td>
