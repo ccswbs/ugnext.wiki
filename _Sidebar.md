@@ -4,5 +4,8 @@
     <ul>
       <li><a href="https://github.com/ccswbs/ugnext/wiki/Environment-Variables">Environment Variables</a></li>
     </ul>
-</li>
+  </li>
+  <li>
+    <a href="https://github.com/ccswbs/ugnext/wiki/Getting-Started">Updating Dependencies</a>
+  </li>
 </ul>
