@@ -105,7 +105,7 @@ Never provide a default value for a non NEXT_PUBLIC variable.
     <td></td>
   </tr>
   <tr>
-    <td>ALWAYS_SHOW_PUBLISHED</td>
+    <td>ALWAYS_SHOW_PUBLISHED_CONTENT</td>
     <td>When set to "true", only published data will be retrieve from data sources. (ex. only published pages from Drupal, etc.)</td>
     <td>No</td>
     <td>false</td>
