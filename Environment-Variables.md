@@ -1,11 +1,8 @@
 All the values can be found on Netlify (Note: This will require you to have access to the ugnext Netlify deploy).
 
-If a variable begins with NEXT_PUBLIC, this means that variable is exposed to the browser and can be accessed in front-end code.
+If a variable begins with NEXT_PUBLIC, this means that the variable is exposed to the browser and can be accessed in front-end code. When adding your own environment variables, NEVER start them with NEXT_PUBLIC if it is meant to be secret. Also, NEVER provide default values for variables that are meant to be secret.
 
-You should assume that any variable not marked as NEXT_PUBLIC is a secret and therefore should only be used in server side code, and should be shared with other team members via a secure channel.
-
-If you need to add your own env variable, be sure to update the table below and DO NOT mark it as NEXT_PUBLIC unless you are absolutely sure that it is safe to do so.
-Never provide a default value for a non NEXT_PUBLIC variable.
+If you aren't sure if a variable is meant to be secret, ask the team or treat it as if it is secret.
 
 <table>
   <tr>
