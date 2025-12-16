@@ -44,37 +44,37 @@ If you need to add your own env variable be sure to update the table below and D
   </tr>
   <tr>
     <td>DRUPAL_API_KEY</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>The API key used to authenticate GraphQL requests made to Drupal/Content Hub.</td>
     <td>Yes</td>
   </tr>
   <tr>
     <td>LDAP_BASE_DN</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>Used for Profiles.</td>
     <td>Yes</td>
   </tr>
   <tr>
     <td>LDAP_BIND_DN</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>Used for Profiles.</td>
     <td>Yes</td>
   </tr>
   <tr>
     <td>LDAP_PASSWORD</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>Used for Profiles.</td>
     <td>Yes</td>
   </tr>
   <tr>
     <td>LDAP_URL</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td>NEXT_PUBLIC_UNIWEB_CLIENT_NAME</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>Used for Profiles.</td>
     <td>Yes</td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_UNIWEB_URL</td>
-    <td>The API key used to authenticate GraphQL request made to Drupal/Content Hub.</td>
+    <td>Used for Profiles.</td>
+    <td>Yes</td>
+  </tr>
+  <tr>
+    <td>NEXT_PUBLIC_UNIWEB_CLIENT_NAME</td>
+    <td>Used for Profiles.</td>
     <td>Yes</td>
   </tr>
   <tr>
