@@ -41,6 +41,8 @@ to follow the steps below.
   <li>Update the table below. Keep in mind that secrets should never have a default value.</li>
 </ul>
 
+<h2>All Environment Variables</h2>
+
 <table>
   <tr>
     <th>Variable</th>
