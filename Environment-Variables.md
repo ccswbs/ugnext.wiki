@@ -31,7 +31,7 @@ to follow the steps below.
   <li>Inform the team about the variable.</li>
   <li>
     Update all appropriate environments with the new variable if it is required.
-    Environmenta that would need to be updated are:
+    Environments that would need to be updated are:
     <ul>
       <li>Netlify</li>
       <li>ugnext Azure Pipeline</li>
