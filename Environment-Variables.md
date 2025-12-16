@@ -172,9 +172,7 @@ to follow the steps below.
     <td>ALWAYS_SHOW_PUBLISHED_CONTENT</td>
     <td>
       This should only be set for a local dev server.
-      
       By default, the development server will allow draft content from Drupal, but sometimes it can be useful to see exactly how content would appear in production.
-
       When set to "true", only published data will be retrieved from Drupal.
     </td>
     <td>No</td>
