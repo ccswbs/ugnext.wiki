@@ -1,8 +1,44 @@
-All the values can be found on Netlify (Note: This will require you to have access to the ugnext Netlify deploy).
+<h2>Where to find environment variable values.</h2>
 
-If a variable begins with NEXT_PUBLIC, this means that the variable is exposed to the browser and can be accessed in front-end code. When adding your own environment variables, NEVER start them with NEXT_PUBLIC if it is meant to be secret. Also, NEVER provide default values for variables that are meant to be secret.
+All the values can be found on Netlify (Note: This will require you to have
+access to the ugnext Netlify deploy).
 
-If you aren't sure if a variable is meant to be secret, ask the team or treat it as if it is secret.
+<h2>Adding a new environment variable.</h2>
+
+Sometimes you may need to add a new environment variable, when doing so be sure
+to follow the steps below.
+
+<ul>
+  <li>
+    Use a descriptive name for the variable. Enivironment variables must always
+    be in all UPPER_SNAKE_CASE and should reveal the intent behind it's usage.
+  </li>
+  <li>
+    Determine if the variable is meant to be secret. If you aren't sure, ask the
+    team or treat it as if it is secret.
+    <ul>
+      <li>
+        If yes, then take extra caution, you MUST only ever use the variable in
+        server side code. Secrets <strong>MUST NEVER</strong> begin with
+        NEXT_PUBLIC.
+      </li>
+      <li>
+        If no, then determine if that variable needs to be exposed to the
+        browser. If it does, then that variable must begin with NEXT_PUBLIC
+      </li>
+    </ul>
+  </li>
+  <li>Inform the team about the variable.</li>
+  <li>
+    Update all appropriate environments with the new variable if it is required.
+    Environmenta that would need to be updated are:
+    <ul>
+      <li>Netlify</li>
+      <li>ugnext Azure Pipeline</li>
+      <li>ugnext-playwright Azure Pipeline</li>
+    </ul>
+  </li>
+</ul>
 
 <table>
   <tr>
@@ -31,13 +67,19 @@ If you aren't sure if a variable is meant to be secret, ask the team or treat it
   </tr>
   <tr>
     <td>FONTAWESOME_PACKAGE_TOKEN</td>
-    <td>The API token for retrieving University of Guelph's custom FontAwesome NPM package</td>
+    <td>
+      The API token for retrieving University of Guelph's custom FontAwesome NPM
+      package
+    </td>
     <td>Yes</td>
     <td></td>
   </tr>
   <tr>
     <td>NEXT_PUBLIC_DRUPAL_BASE_URL</td>
-    <td>The base URL for the Drupal Backend. Typically this will be either the live Content Hub or a multidev</td>
+    <td>
+      The base URL for the Drupal Backend. Typically this will be either the
+      live Content Hub or a multidev
+    </td>
     <td>No</td>
     <td>https://api.liveugconthub.uoguelph.dev</td>
   </tr>
@@ -55,7 +97,10 @@ If you aren't sure if a variable is meant to be secret, ask the team or treat it
   </tr>
   <tr>
     <td>DRUPAL_API_KEY</td>
-    <td>The API key used to authenticate GraphQL requests made to Drupal/Content Hub.</td>
+    <td>
+      The API key used to authenticate GraphQL requests made to Drupal/Content
+      Hub.
+    </td>
     <td>Yes</td>
     <td></td>
   </tr>
@@ -97,13 +142,19 @@ If you aren't sure if a variable is meant to be secret, ask the team or treat it
   </tr>
   <tr>
     <td>HOME_ACTIVE_STORY_ID</td>
-    <td>Used to determine which story is active on the homepage. See data/yaml/home/stories/ for more.</td>
+    <td>
+      Used to determine which story is active on the homepage. See
+      data/yaml/home/stories/ for more.
+    </td>
     <td>No</td>
     <td></td>
   </tr>
   <tr>
     <td>ALWAYS_SHOW_PUBLISHED_CONTENT</td>
-    <td>When set to "true", only published data will be retrieve from data sources. (ex. only published pages from Drupal, etc.)</td>
+    <td>
+      When set to "true", only published data will be retrieve from data
+      sources. (ex. only published pages from Drupal, etc.)
+    </td>
     <td>No</td>
     <td>false</td>
   </tr>
