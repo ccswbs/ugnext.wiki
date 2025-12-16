@@ -4,7 +4,6 @@ To get set up:
 
 1. Install bun https://bun.sh/docs/installation
 2. Ensure you have a .env file with the appropriate environment variables (see [this page](https://github.com/ccswbs/ugnext/wiki/Environment-Variables) for more details)
-   
 3. Run `bun install` in your terminal
 4. Start the codegen script in watch mode using `bun run codegen:watch`
 5. In another terminal, start the development server using `bun run dev`
